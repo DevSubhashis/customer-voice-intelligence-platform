@@ -1,0 +1,72 @@
+# Python virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python build and distribution
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Confidential client datasets
+data/raw/*
+data/staging/*
+data/processed/*
+
+# Generated database
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Generated analytical outputs
+outputs/
+
+# Validation logs and reports
+validation/
+
+# Trained machine learning models
+*.joblib
+*.pkl
+*.pickle
+
+# Academic submission documents
+Student_Project_Workbook_Final.pdf
+SHA256SUMS.txt
+
+# Archives and logs
+*.zip
+*.log
+
+# Preserve empty data directories
+!data/raw/.gitkeep
+!data/staging/.gitkeep
+!data/processed/.gitkeep
